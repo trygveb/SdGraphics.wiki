@@ -1,4 +1,3 @@
-# Welcome to the SdGraphics wiki!
 This is my first WIki and my first public Github project.
 
 ## What is SdGraphics?
