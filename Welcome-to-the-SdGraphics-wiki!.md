@@ -5,8 +5,9 @@ SdGraphics is a Windows program that reads text files from the output of Sd, whi
 If you ar not familiar with Sd, this program is not intended for you.
 
 ## Sd instructions
-1. Create a new file for each tip.
-1. End each sequence.
+1. Edit the sd.ini file
+2. Create a new file for each tip.
+3. End each sequence.
 
 ### Sd ini file
 `[Options]`  
@@ -19,8 +20,8 @@ If you ar not familiar with Sd, this program is not intended for you.
 
 ## Using SdGraphics
 Start by opening a Sd file from the File menu.
-A PDF file will be produced and displayed with the current settings.
-Chanhe settings and click Redraw.
+A PDF page will be produced and displayed with the current settings.
+Change settings and click Redraw, and the PDF page will be updated.
 
 ### Settings
 <table>
