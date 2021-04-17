@@ -10,7 +10,7 @@ displayed one by one.
 
 ## Sd instructions
 1. Edit the sd.ini file
-2. Create a new file for each tip.
+2. Use Sd to create one file for each tip.
 3. End each sequence.
 
 ### Sd ini file
@@ -24,33 +24,19 @@ displayed one by one.
 
 ## Using SdGraphics
 Start by opening a Sd file from the File menu.
-A PDF page will be produced and displayed with the current settings.
-Change settings and click Redraw, and the PDF page will be updated.
+A PDF page will be produced and displayed with the current configuration.
+Change configuration and click Redraw, and the PDF page will be updated.
 
-### Settings
-<table>
-<tr>
-<th>Setting</th><th>Comment</th>
-</tr><tr>
-<td>Line height</td><td>pixels</td>
-</tr><tr>
-<td>Blank space</td><td>pixels</td>
-</tr><tr>
-<td>Margin top</td><td>pixels</td>
-</tr><tr>
-<td>Margin bottom</td><td>pixels</td>
-</tr><tr>
-<td>Max line length</td><td>pixels</td>
-</tr><tr>
-<td>Break lines></td><td>Check if lines longer than Max line length should be broken</td>
-</tr><tr>
-<td>Dancer size</td><td>pixels</td>
-</tr><tr>
-<td>Nose size</td><td>pixels</td>
-</tr><tr>
-<td>View</td><td>See below</td>
-</tr>
-</table>
+### Configuration
+User defined configuration is handled by two classes derived from 
+[System.Configuration.ApplicationSettingsBase](https://docs.microsoft.com/en-us/dotnet/api/system.configuration.applicationsettingsbase?view=net-5.0),
+ using the   [LocalFileSettingsProvider Class](https://docs.microsoft.com/en-us/dotnet/api/system.configuration.localfilesettingsprovider?view=net-5.0) to persist data between sessions.
+The two classes are Preferences and UserSettings. Each class has corresponding value class (PreferencesValues and SettingsValues).
+The value classes are persisted in Json format.
+The difference between the classes is that Preferences are coupled to the values in the main form, and changes are automatically persisted when you close the form.
+The Usersettings are displayed and edited in the Settings form. To persist them, the user must click on the Save button.
+
+See the code or the help file for documentation of each value..
 
 ## Features
 ### Views
